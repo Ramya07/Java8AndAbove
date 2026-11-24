@@ -18,6 +18,15 @@ public class Student
         this.gender = gender;
         this. activities = activities;
     }
+
+    public Student() {
+
+    }
+
+    public Student(String s) {
+        this.name = s;
+    }
+
     public String getGender() {return gender;}
     public void setGender(String gender) { this.gender = gender;}
     public double getGpa() {return gpa;}
